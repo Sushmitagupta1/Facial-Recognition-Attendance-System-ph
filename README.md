@@ -1,7 +1,4 @@
 # Facial-Recognition-Attendance-System-ph
-Here’s a professional GitHub project description based on your Face Recognition + Machine Learning project.
-
-# Face Recognition System using OpenCV and Machine Learning
 
 This project is a Face Recognition System developed using Python, OpenCV, NumPy, Pandas, and Scikit-learn. The main objective of this project is to detect and recognize human faces using machine learning techniques.
 
